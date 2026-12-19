@@ -5,7 +5,7 @@ The Gemini CLI extension for [Splatchat](https://splatchat.com). Splatchat chara
 ## Install
 
 ```bash
-gemini extensions install https://github.com/splatchat/gemini-extension
+gemini extensions install https://github.com/splatchatdotcom/gemini-extension
 ```
 
 Then start Gemini CLI and sign in:
