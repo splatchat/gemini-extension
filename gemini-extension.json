@@ -1,0 +1,16 @@
+{
+  "name": "splatchat",
+  "version": "1.0.0",
+  "description": "Talk with your Splatchat AI characters and manage what they remember.",
+  "mcpServers": {
+    "splatchat": {
+      "url": "https://mcp.splatchat.com/mcp",
+      "type": "http",
+      "oauth": {
+        "enabled": true,
+        "scopes": ["characters", "sessions", "memory", "kb", "account"]
+      }
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
